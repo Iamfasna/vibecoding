@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+      <section id="about">
+        <h1>About Me</h1>
+        <p>
+          Hello! I'm <strong>[Your Name]</strong>, a web developer passionate about
+          building clean and user-friendly websites.
+        </p>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects">
+          <div class="project-card">
+            <h3>Task Manager</h3>
+            <p>Manage your daily tasks efficiently.</p>
+          </div>
+          <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>This portfolio built with HTML, CSS, and JS.</p>
+          </div>
+          <div class="project-card">
+            <h3>Weather App</h3>
+            <p>Get real-time weather updates for any city.</p>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+          <label>
+            Name:
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email:
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message:
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </div>
+
+    <button id="clickMe">Click me </button>
+    
+    <script src="index.js"></script>
+  </body>
+</html>
